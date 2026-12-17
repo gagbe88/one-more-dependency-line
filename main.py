@@ -2,7 +2,7 @@
 
 from pathlib import Path
 
-ENTRY = "It is a 4 kilobyte package that formats one comma, it drags in 41 friends, and I promise this is the last one."
+ENTRY = "I need one more tiny package to format a comma, and it brings forty one packages to argue about what a comma is."
 
 PRIMARY = Path("/output/entry.txt")
 FALLBACK = Path("output/entry.txt")
